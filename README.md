@@ -1,5 +1,7 @@
 # Durable Stripe & Generic Webhooks (Scale to Zero)
 
+[![Deploy on Gregale](https://gregale.dev/deploy-badge.svg)](https://gregale.dev/deploy?repo=https://github.com/gregale-dev/durable-stripe-webhooks)
+
 Accept Stripe and custom HMAC-SHA256 webhooks reliably even while your backend
 MicroVM is parked at `$0` compute.
 
