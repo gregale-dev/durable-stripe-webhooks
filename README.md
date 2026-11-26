@@ -3,7 +3,7 @@
 Accept Stripe and custom HMAC-SHA256 webhooks reliably even while your backend
 MicroVM is parked at `$0` compute.
 
-With [Gregale Inbound Webhooks](https://gregale.dev/features/durable-webhooks),
+With [Gregale Inbound Webhooks](https://gregale.dev/features/durable-webhooks-and-workflows),
 Gregale checks the provider signature (`Stripe-Signature` or generic
 `X-Gregale-Signature`) at the edge, deduplicates retries on event ID, persists
 the payload to your durable invocation queue, and returns `202 Accepted`
