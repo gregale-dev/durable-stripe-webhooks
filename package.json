@@ -1,0 +1,15 @@
+{
+  "name": "durable-stripe-webhooks",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Durable Stripe and generic HMAC-SHA256 webhook receiver with X-Gregale-Event-ID deduplication, retries, and DLQ replay while parked.",
+  "scripts": {
+    "start": "node src/server.js",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "license": "MIT"
+}
