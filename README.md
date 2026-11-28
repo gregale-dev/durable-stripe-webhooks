@@ -71,6 +71,12 @@ The starter ships with an in-memory bounded `MemoryEventStore` for zero-setup
 local testing. Swap `store` in [src/app.js](./src/app.js) with a PostgreSQL
 `INSERT ... ON CONFLICT DO NOTHING` table before running multiple replicas.
 
+## Guides
+
+On [gregale.dev](https://gregale.dev):
+
+- [Receive Stripe and signed webhooks while scaled to zero](https://gregale.dev/articles/durable-inbound-webhooks-scale-to-zero)
+
 ## License
 
 MIT — see [LICENSE](./LICENSE).
